@@ -153,7 +153,5 @@ app/streamlit_app.py
 ## Roadmap
 - [x] **Phase 1:** LangGraph workflow, 7 agents, hybrid RAG, budget loop, approval + simulated booking, re-planning,
       packing list / phrases, CLI, API, Streamlit UI, tests
-- [ ] Group-trip mode: merge several travellers' preferences and budgets
 - [ ] Trains and buses for India with real timetables
-- [ ] A real booking provider behind `Booker` (e.g. Duffel sandbox)
 - [ ] Voice assistant while travelling
